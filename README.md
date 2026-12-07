@@ -9,7 +9,7 @@ Before signing a swap on a long-tail Solana token, SeekerLens lets you point you
 ## Installable Android APK
 
 - **Latest APK (GitHub Release):** [`SeekerLens-v1.0.0.apk`](https://github.com/metopq/seeker-lens/releases/download/v1.0.0/SeekerLens-v1.0.0.apk) ([All Releases](https://github.com/metopq/seeker-lens/releases))
-- **Demo Video (≤ 3 min):** *Add your YouTube / Loom / X link here after recording.*
+- **Demo Video (≤ 3 min):** [Watch SeekerLens Demo on YouTube](https://youtube.com/shorts/AIs5M-5aWII)
 
 Install directly on a Seeker device, Android phone, or emulator via ADB:
 

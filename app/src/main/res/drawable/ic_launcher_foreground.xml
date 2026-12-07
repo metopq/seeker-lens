@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Lens Ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#14F195"
+        android:strokeWidth="5"
+        android:pathData="M54,28 A26,26 0 1,1 53.99,28 Z" />
+    <!-- Inner Shield Check -->
+    <path
+        android:fillColor="#8DC63F"
+        android:pathData="M54,36 L67,42 L67,53 C67,62 61,69 54,72 C47,69 41,62 41,53 L41,42 Z" />
+    <path
+        android:fillColor="#0A0E17"
+        android:pathData="M51.5,58.5 L46.5,53.5 L49,51 L51.5,53.5 L59,46 L61.5,48.5 Z" />
+    <!-- Scanner Handle Accent -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#9945FF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M73,73 L82,82" />
+</vector>

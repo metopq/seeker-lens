@@ -1,0 +1,9 @@
+name = "seekerlens-coingecko-proxy"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+COINGECKO_API_TIER = "demo"
+
+# Set secret via:
+# wrangler secret put COINGECKO_API_KEY
